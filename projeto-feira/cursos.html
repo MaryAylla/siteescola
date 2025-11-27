@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Curso</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container">
+            <a href="index.html" class="logo-texto">← Voltar</a>
+            <span style="font-weight: 600; color: #888;">Detalhes do Curso</span>
+        </div>
+    </header>
+
+    <section class="curso-header">
+        <div class="container" style="flex-direction: column;">
+            <img id="detalhe-img" src="" class="icone-destaque" alt="Icone">
+            <h1 id="detalhe-titulo" style="font-size: 2.5rem; margin-bottom: 10px;">Carregando...</h1>
+            <p id="detalhe-resumo" style="font-size: 1.2rem; color: #555;">...</p>
+        </div>
+    </section>
+
+    <main class="container">
+        
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>Sobre o Curso</h3>
+                <p id="detalhe-desc" style="line-height: 1.8; color: #444;">...</p>
+            </div>
+
+            <div class="info-box">
+                <h3>O que você vai aprender?</h3>
+                <ul id="lista-aprender" style="list-style: none; padding-left: 0;">
+                    </ul>
+            </div>
+
+            <div class="info-box" style="grid-column: 1 / -1;"> <h3>Mercado de Trabalho</h3>
+                <p id="detalhe-mercado">...</p>
+            </div>
+        </div>
+
+        <section style="margin-bottom: 80px;">
+            <h2 style="text-align: center; margin-bottom: 40px;">Quem faz acontecer</h2>
+            <div id="container-equipe" class="lista-equipe">
+                </div>
+        </section>
+
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
